@@ -9,7 +9,19 @@
     "geom:bbox":"51.5075,25.4175,51.5075,25.4175",
     "geom:latitude":25.4175,
     "geom:longitude":51.5075,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Lusail",
+    "gn:country_code":"QA",
+    "gn:dem":4,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13512674,
+    "gn:latitude":25.4175,
+    "gn:longitude":51.5075,
+    "gn:modification_date":"2026-03-18",
+    "gn:name":"Lusail",
     "gn:population":198600,
+    "gn:timezone":"Asia/Qatar",
     "iso:country":"QA",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108757963 (Jabal Thuaileb/Al Kharayej/Lusail/Al Egla/Wadi Al Banat), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13512674: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13512674"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895008387,
-    "wof:lastmodified":1795733042,
+    "wof:lastmodified":1795933085,
     "wof:name":"Lusail",
     "wof:parent_id":1108757963,
     "wof:placetype":"locality",
