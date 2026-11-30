@@ -26,6 +26,12 @@
     "lbl:bbox":"51.06388,25.83959,51.10388,25.87959",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787896668556: \"5651ada4-d121-477d-a400-3cc12d24783b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":289899
+        "gn:id":289899,
+        "ovtr:id":"5651ada4-d121-477d-a400-3cc12d24783b"
     },
     "wof:country":"QA",
     "wof:geomhash":"5d387bd420961647e219b6a905d307ec",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1327020567,
-    "wof:lastmodified":1566609670,
+    "wof:lastmodified":1796066469,
     "wof:name":"`Ayn an Nu`man",
     "wof:parent_id":1108757947,
     "wof:placetype":"locality",
